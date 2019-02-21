@@ -12,7 +12,7 @@ Eftersom jag inte kommer ihåg mitt lösenord, var jag tvungen att skapa ett nyt
 
 ---------------------------------------------
 
-# 2019-02-021
+# 2019-02-21
 ## Vad har du gjort?
 Jag har skissat bloggen och lekt lite med css och databas. 
 
