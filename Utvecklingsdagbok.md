@@ -9,3 +9,17 @@ Eftersom jag inte kommer ihåg mitt lösenord, var jag tvungen att skapa ett nyt
 * Fråga David eller Emil om hjälp
 * Repetera allt för att komma ihåg hur man gör 
 * Börja med projektet
+
+---------------------------------------------
+
+# 2019-02-021
+## Vad har du gjort?
+Jag har skissat bloggen och lekt lite med css och databas. 
+
+## Vilka problem hade du?
+Jag har glömt hur SQLite fungerar och har haft problem med slim.
+
+## Vad ska du göra nästa gång?
+* Fråga David eller Emil om databasen
+* Lista ut problemet med slim
+* Fortsätt med projektet
