@@ -23,3 +23,17 @@ Jag har glömt hur SQLite fungerar och har haft problem med slim.
 * Fråga David eller Emil om databasen
 * Lista ut problemet med slim
 * Fortsätt med projektet
+
+---------------------------------------------
+
+# 2019-03-07
+## Vad har du gjort?
+Har ändrat runt lite. 
+
+## Vilka problem hade du?
+Nästan allt, särskilt Bcrypt och hur man använder slim.
+## Vad ska du göra nästa gång?
+* Gå till programmeringstugan
+* Lista ut problemet med slim och bcrypt
+* Fortsätt med projektet
+
