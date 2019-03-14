@@ -37,3 +37,14 @@ Nästan allt, särskilt Bcrypt och hur man använder slim.
 * Lista ut problemet med slim och bcrypt
 * Fortsätt med projektet
 
+---------------------------------------------
+
+# 2019-03-14
+## Vad har du gjort?
+Har försköt att arbeta med projektet
+
+## Vilka problem hade du?
+Nästan allt, särskilt Bcrypt och hur man använder slim.
+
+## Vad ska du göra nästa gång?
+* Lämna in projektet
